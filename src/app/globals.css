@@ -46,6 +46,13 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* quiza custom theme */
+  --color-card-border: #27272a;
+  --color-primary-light: #a78bfa;
+  --color-accent-amber: #fbbf24;
+  --color-accent-green: #22c55e;
+  --color-accent-red: #ef4444;
 }
 
 :root {
@@ -127,4 +134,11 @@
   html {
     @apply font-sans;
   }
+}
+
+body {
+  background: #09090b;
+  color: #fafafa;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
